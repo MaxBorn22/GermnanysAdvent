@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kriminalität-Adventskalender 2026 – aktuellinformiert.de</title>
+<style>
+  :root {
+    --bg: #0f1419;
+    --card-bg: #1a2332;
+    --door: rgba(255, 255, 255, 0.12);
+    --door-hover: rgba(255, 255, 255, 0.22);
+    --accent: #c9a227;
+    --text: #e8e6e3;
+    --muted: #a0a8b8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(160deg, #0b0f14 0%, #1a1f2e 50%, #0f1419 100%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 2rem 1rem 4rem;
+    line-height: 1.45;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #e8d5a3, #c9a227);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+
+  .month {
+    max-width: 1400px;
+    margin: 0 auto 3.5rem;
+  }
+
+  .month-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid rgba(201, 162, 39, 0.35);
+    color: var(--accent);
+    letter-spacing: 0.03em;
+  }
+
+  .doors {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1.1rem;
+  }
+
+  .door {
+    aspect-ratio: 1 / 1.15;
+    position: relative;
+    perspective: 1000px;
+    cursor: pointer;
+  }
+
+  .door-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
+  }
+
+  .door.open .door-inner {
+    transform: rotateY(-180deg);
+  }
+
+  .door-front, .door-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem;
+    text-align: center;
+  }
+
+  .door-front {
+    background: var(--door);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  }
+
+  .door:hover .door-front {
+    background: var(--door-hover);
+    border-color: rgba(201, 162, 39, 0.45);
+  }
+
+  .door-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .door-date-short {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+  }
+
+  .door-back {
+    background: var(--card-bg);
+    border: 1px solid rgba(201, 162, 39, 0.4);
+    transform: rotateY(180deg);
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding: 1rem 0.9rem;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+  }
+
+  .door-back .full-date {
+    font-size: 0.78rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+
+  .door-back .title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin-bottom: 0.45rem;
+    line-height: 1.3;
+  }
+
+  .door-back .subtitle {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 0.7rem;
+  }
+
+  .door-back a {
+    display: inline-block;
+    margin-top: auto;
+    font-size: 0.78rem;
+    color: #7eb8ff;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  .door-back a:hover {
+    border-bottom-color: #7eb8ff;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 4rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  footer a {
+    color: #7eb8ff;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kriminalität-Adventskalender 2026</h1>
+  <p class="subtitle">Alle Fälle der Kategorie „Kriminalität“ von aktuellinformiert.de – hinter jedem Türchen ein Fall</p>
+</header>
+
+<!-- JANUAR -->
+<section class="month">
+  <h2 class="month-title">Januar 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">09</div><div class="door-date-short">09.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">09. Januar 2026</div>
+          <div class="title">Achtjähriges Mädchen in Gütersloh von Jugendlichen angegriffen</div>
+          <div class="subtitle">Polizei sucht Zeugen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">13</div><div class="door-date-short">13.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">13. Januar 2026</div>
+          <div class="title">Polizeilicher Schusswaffengebrauch nach Bedrohungslage</div>
+          <div class="subtitle">38-jähriger Mann im psychischen Ausnahmezustand schwer verletzt</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">14</div><div class="door-date-short">14.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">14. Januar 2026</div>
+          <div class="title">Messerangriff im Media Markt in Ulm</div>
+          <div class="subtitle">Tatverdächtiger Eritreer erst vor kurzem aus Haft entlassen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">21</div><div class="door-date-short">21.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">21. Januar 2026</div>
+          <div class="title">Messerangriff auf Security-Mitarbeiter der Stadtverwaltung Emden</div>
+          <div class="subtitle">Tatverdächtiger ist polizeibekannt und hatte bereits Hausverbot</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">23</div><div class="door-date-short">23.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">23. Januar 2026</div>
+          <div class="title">„Mein Kind ist von einem Monster getötet worden“ – Eltern fordern Aufarbeitung</div>
+          <div class="subtitle">Ein angekündigter und möglicherweise vermeidbarer Mord in einer Psychiatrie in München</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">29</div><div class="door-date-short">29.01.</div></div>
+        <div class="door-back">
+          <div class="full-date">29. Januar 2026</div>
+          <div class="title">Messerangriff im Ulmer Media Markt</div>
+          <div class="subtitle">Opfer schwebt weiterhin in Lebensgefahr – Tatverdächtiger verweigert Aussage</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEBRUAR -->
+<section class="month">
+  <h2 class="month-title">Februar 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">05</div><div class="door-date-short">05.02.</div></div>
+        <div class="door-back">
+          <div class="full-date">05. Februar 2026</div>
+          <div class="title">Joggerin von zwei Männern in Lörrach angegriffen</div>
+          <div class="subtitle">Polizeibekannter Nigerianer in Gewahrsam genommen – ein weiterer Tatverdächtiger flüchtig</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">09</div><div class="door-date-short">09.02.</div></div>
+        <div class="door-back">
+          <div class="full-date">09. Februar 2026</div>
+          <div class="title">Tatverdächtiger im Fall Serkan C. kein Syrer</div>
+          <div class="subtitle">Staatsanwaltschaft dementiert Gerüchte</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">11</div><div class="door-date-short">11.02.</div></div>
+        <div class="door-back">
+          <div class="full-date">11. Februar 2026</div>
+          <div class="title">Scheinvaterschaften – ein Problem mit weitreichenden Folgen</div>
+          <div class="subtitle">Zwei Tötungsdelikte durch Mitglieder einer Roma-Familie – Falsche Vaterschaftsanerkennung sicherte Aufenthalt</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">23</div><div class="door-date-short">23.02.</div></div>
+        <div class="door-back">
+          <div class="full-date">23. Februar 2026</div>
+          <div class="title">Messerangriff am Hauptbahnhof Würzburg</div>
+          <div class="subtitle">35-jähriger Afghane festgenommen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MÄRZ -->
+<section class="month">
+  <h2 class="month-title">März 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">25</div><div class="door-date-short">25.03.</div></div>
+        <div class="door-back">
+          <div class="full-date">25. März 2026</div>
+          <div class="title">Messerangriff in Regionalbahn – Großeinsatz am Bahnhof Sulzbach</div>
+          <div class="subtitle">18-Jährige mit Messer angegriffen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">28</div><div class="door-date-short">28.03.</div></div>
+        <div class="door-back">
+          <div class="full-date">28. März 2026</div>
+          <div class="title">Mörder der beiden Maler in Oggersheim griff Mitpatienten im Pfalzklinikum mit einem Messer an</div>
+          <div class="subtitle">Über ein Jahr nach Attacke noch kein Prozess</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APRIL -->
+<section class="month">
+  <h2 class="month-title">April 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">02</div><div class="door-date-short">02.04.</div></div>
+        <div class="door-back">
+          <div class="full-date">02. April 2026</div>
+          <div class="title">Aus Maßregelvollzug geflohener Sexualstraftäter in Spanien festgenommen</div>
+          <div class="subtitle">Abschiebung nach Marokko</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">13</div><div class="door-date-short">13.04.</div></div>
+        <div class="door-back">
+          <div class="full-date">13. April 2026</div>
+          <div class="title">Mann im Stadtpark Pulheim erstochen</div>
+          <div class="subtitle">Zwei Syrer festgenommen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">16</div><div class="door-date-short">16.04.</div></div>
+        <div class="door-back">
+          <div class="full-date">16. April 2026</div>
+          <div class="title">Polizei fasst mutmaßliche IS-Kämpfer in Sachsen</div>
+          <div class="subtitle">Drei Iraker festgenommen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAI -->
+<section class="month">
+  <h2 class="month-title">Mai 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">04</div><div class="door-date-short">04.05.</div></div>
+        <div class="door-back">
+          <div class="full-date">04. Mai 2026</div>
+          <div class="title">Mann will Kind auf Spielplatz entführen und greift Großmutter mit Schere an</div>
+          <div class="subtitle">Polizei will auf Nachfrage Staatsangehörigkeit des Tatverdächtigen nicht bekanntgeben</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">07</div><div class="door-date-short">07.05.</div></div>
+        <div class="door-back">
+          <div class="full-date">07. Mai 2026</div>
+          <div class="title">Geflohener Straftäter aus Klinik in Emmendingen greift Kind an</div>
+          <div class="subtitle">Zweite Flucht binnen weniger Tage aus forensischer Klinik in Emmendingen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">15</div><div class="door-date-short">15.05.</div></div>
+        <div class="door-back">
+          <div class="full-date">15. Mai 2026</div>
+          <div class="title">Koblenz: Mädchen auf Toilette missbraucht – 20-jähriger Afghane in Haft</div>
+          <div class="subtitle">Staatsanwaltschaft hält sich unter Verweis auf laufende Ermittlungen bedeckt</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">20</div><div class="door-date-short">20.05.</div></div>
+        <div class="door-back">
+          <div class="full-date">20. Mai 2026</div>
+          <div class="title">Gruppenvergewaltigungen in Bayern 2025 – eine Bilanz</div>
+          <div class="subtitle">Hohe Aufklärungsrate – Tatverdächtige meist Ausländer – Opfer meist Deutsche</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JUNI -->
+<section class="month">
+  <h2 class="month-title">Juni 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">15</div><div class="door-date-short">15.06.</div></div>
+        <div class="door-back">
+          <div class="full-date">15. Juni 2026</div>
+          <div class="title">Fahndung nach aus Maßregelvollzug entwichenem Straftäter</div>
+          <div class="subtitle">Gesuchter kam nach genehmigtem Freigang nicht zurück und ist möglicherweise bewaffnet</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">19</div><div class="door-date-short">19.06.</div></div>
+        <div class="door-back">
+          <div class="full-date">19. Juni 2026</div>
+          <div class="title">Mord an Leo S. – Frankfurt Hauptbahnhof – 29.07.2019</div>
+          <div class="subtitle">Täter wegen Schuldunfähigkeit freigesprochen und im Maßregelvollzug untergebracht</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">30</div><div class="door-date-short">30.06.</div></div>
+        <div class="door-back">
+          <div class="full-date">30. Juni 2026</div>
+          <div class="title">16-Jährige in Stuttgart vergewaltigt</div>
+          <div class="subtitle">Erneut wurde eine Jugendliche Opfer eines Sexualdelikts im öffentlichen Raum – mit ähnlicher Täterbeschreibung</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JULI -->
+<section class="month">
+  <h2 class="month-title">Juli 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">01</div><div class="door-date-short">01.07.</div></div>
+        <div class="door-back">
+          <div class="full-date">01. Juli 2026</div>
+          <div class="title">Behördenversagen und das Ignorieren von religiöser Radikalisierung</div>
+          <div class="subtitle">Eine Aufarbeitung des Messerangriffs auf ein vierjähriges Mädchen in Wangen – aktualisiert</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">22</div><div class="door-date-short">22.07.</div></div>
+        <div class="door-back">
+          <div class="full-date">22. Juli 2026</div>
+          <div class="title">DB Mitarbeiter nach Eskalation bei Kontrolle aus fahrendem Zug gestürzt</div>
+          <div class="subtitle">Anwalt des Tatverdächtigen: Aggression ging von Mitarbeiter aus</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">27</div><div class="door-date-short">27.07.</div></div>
+        <div class="door-back">
+          <div class="full-date">27. Juli 2026</div>
+          <div class="title">Die strafrechtliche Geschichte des Abdul B.</div>
+          <div class="subtitle">Wenn erwachsene Islamisten wie jugendliche Ladendiebe behandelt werden</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">28</div><div class="door-date-short">28.07.</div></div>
+        <div class="door-back">
+          <div class="full-date">28. Juli 2026</div>
+          <div class="title">Getöteter 14-Jähriger in Memmingen</div>
+          <div class="subtitle">Mutmaßlicher Täter seit 2023 ausreisepflichtig – Meldeadresse in Senden</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">31</div><div class="door-date-short">31.07.</div></div>
+        <div class="door-back">
+          <div class="full-date">31. Juli 2026</div>
+          <div class="title">Schwertmord Stuttgart-Fasanenhof</div>
+          <div class="subtitle">Tochter (11) muss Mord an Vater mitansehen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUGUST -->
+<section class="month">
+  <h2 class="month-title">August 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">02</div><div class="door-date-short">02.08.</div></div>
+        <div class="door-back">
+          <div class="full-date">02. August 2026</div>
+          <div class="title">Mord an Rentner Peter M. in Ludwigsburg</div>
+          <div class="subtitle">Ein brutales Verbrechen das kaum Beachtung fand</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">04</div><div class="door-date-short">04.08.</div></div>
+        <div class="door-back">
+          <div class="full-date">04. August 2026</div>
+          <div class="title">Bedrohung mit Messer in Bad Oeynhausen</div>
+          <div class="subtitle">Senegalese in psychiatrische Klinik eingewiesen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">19</div><div class="door-date-short">19.08.</div></div>
+        <div class="door-back">
+          <div class="full-date">19. August 2026</div>
+          <div class="title">Frau am Bahnhof in Pfaffenhofen an der Ilm vergewaltigt und geschlagen</div>
+          <div class="subtitle">Nigerianer rastet bei Urteilsverkündung aus und greift Polizeibeamte an</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">27</div><div class="door-date-short">27.08.</div></div>
+        <div class="door-back">
+          <div class="full-date">27. August 2026</div>
+          <div class="title">Waakirchen – Tunesier lebt im Wald und bedroht Menschen</div>
+          <div class="subtitle">Über Chancenkarte nach Deutschland gekommen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEPTEMBER -->
+<section class="month">
+  <h2 class="month-title">September 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">15</div><div class="door-date-short">15.09.</div></div>
+        <div class="door-back">
+          <div class="full-date">15. September 2026</div>
+          <div class="title">Messerangriff auf Elfjährigen in Vilshofen</div>
+          <div class="subtitle">Eritreer beging in Haft weitere Straftaten</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OKTOBER -->
+<section class="month">
+  <h2 class="month-title">Oktober 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">02</div><div class="door-date-short">02.10.</div></div>
+        <div class="door-back">
+          <div class="full-date">02. Oktober 2026</div>
+          <div class="title">17-jähriger in Hamburg wegen Vorbereitung eines Anschlags verhaftet</div>
+          <div class="subtitle">Syrer wollte „Ungläubige“ töten – Prozessbeginn</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOVEMBER -->
+<section class="month">
+  <h2 class="month-title">November 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">04</div><div class="door-date-short">04.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">04. November 2026</div>
+          <div class="title">70-jährige Frau in Hamburg-Lokstedt getötet</div>
+          <div class="subtitle">Hinweise auf psychische Erkrankung bei tatverdächtigem Gambier</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">07</div><div class="door-date-short">07.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">07. November 2026</div>
+          <div class="title">Abschiebungen aus dem Maßregelvollzug</div>
+          <div class="subtitle">Wenn Flüchtlinge zu Mördern werden und die Gerechtigkeit auf der Strecke bleibt</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">10</div><div class="door-date-short">10.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">10. November 2026</div>
+          <div class="title">Sexualdelikte in Nürtingen – Prozessbeginn</div>
+          <div class="subtitle">13 Jahre altes Mädchen vergewaltigt und mehrere Frauen angegriffen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">11</div><div class="door-date-short">11.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">11. November 2026</div>
+          <div class="title">70 Jahre alte Frau in Hamburger Stadtteil Lokstedt getötet</div>
+          <div class="subtitle">Tatverdächtiger vorbestraft und wegen psychischer Auffälligkeiten in Klinik gewesen</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">12</div><div class="door-date-short">12.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">12. November 2026</div>
+          <div class="title">Ingolstädter Klinikchef bei Unfall gestorben – illegales Autorennen</div>
+          <div class="subtitle">Fahrer wegen Mordverdacht in Untersuchungshaft</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">19</div><div class="door-date-short">19.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">19. November 2026</div>
+          <div class="title">Schüler soll Anschlag auf Moschee geplant haben</div>
+          <div class="subtitle">Anhaltspunkte für rechtsradikale Gesinnung aber auch psychische Erkrankung</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">20</div><div class="door-date-short">20.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">20. November 2026</div>
+          <div class="title">Sechsfachmord in Stade – Mutter und Fluchtwagenfahrerin weiter auf freiem Fuß</div>
+          <div class="subtitle">Staatsanwaltschaft mauert bei Fragen zu Angeklagten</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">26</div><div class="door-date-short">26.11.</div></div>
+        <div class="door-back">
+          <div class="full-date">26. November 2026</div>
+          <div class="title">Schweinfurt: Missbrauch einer 13-jährigen Schülerin – mehrere Tatverdächtige</div>
+          <div class="subtitle">Was bisher bekannt ist</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEZEMBER -->
+<section class="month">
+  <h2 class="month-title">Dezember 2026</h2>
+  <div class="doors">
+    <div class="door" onclick="this.classList.toggle('open')">
+      <div class="door-inner">
+        <div class="door-front"><div class="door-number">10</div><div class="door-date-short">10.12.</div></div>
+        <div class="door-back">
+          <div class="full-date">10. Dezember 2026</div>
+          <div class="title">Zwei Messerangriffe binnen weniger Stunden in Mülheim an der Ruhr</div>
+          <div class="subtitle">Zwei Männer lebensgefährlich verletzt – Polizei nimmt nach Fahndung Tatverdächtigen fest</div>
+          <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">Artikel öffnen →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Quelle: <a href="https://aktuellinformiert.de/nachrichten/" target="_blank">aktuellinformiert.de/nachrichten</a> · 
+  Nur Kategorie „Kriminalität“ · Stand 12.12.2026<br>
+  Klicke auf die halbtransparenten Türchen, um die Fälle zu öffnen.
+</footer>
+
+</body>
+</html>
